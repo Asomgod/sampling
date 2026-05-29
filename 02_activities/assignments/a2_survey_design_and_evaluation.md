@@ -40,26 +40,26 @@ For the **Canadian General Social Survey on Giving, Volunteering, and Participat
 
 ## Part A - Survey Design: 
 
-The number of your chosen topic: `#`
+The number of your chosen topic: `#1`
 
 Describe the purpose of your survey:
 ```
-write your answer here...
+The purpose of my survey is to identify the main causes of high turnover in entry- and lower-level employees at the company. The survey will measure employee satisfaction related to workload, support, compensation, training, and work-life balance. The responses will be collected and used to understand entry- and lower-level employee concerns to make plans to improve retention and satisfaction amongst entry- and lower-level employees.
 ```
 
 Describe your target population, sampling frame, sampling units, and observational units:
 ```
-write your answer here...
+The target population is all current entry- and lower-level employees working at the company across all departments. The sampling frame is the company's database records of all employed entry- and lower-level workers. The sampling units are the individual employees from the company's database. The observational units are the employees who actually complete the survey and provide valid responses to the questions.
 ```
 
 Your 5-10 question survey:
 ```
-1. write your question here...
-2. write your question here...
-3. write your question here...
-4. write your question here...
-5. write your question here...
-6. write your question here... (optional)
+1. How satisfied are you with your job?
+2. How manageable is your current workload?
+3. How much support are you receiving  to complete your job?
+4. Are you receiving opportunities to expand your skillset?
+5. Does your compensation match the requirements of your work?
+6. How well does the company support your work-life balance?
 7. write your question here... (optional)
 8. write your question here... (optional)
 9. write your question here... (optional)
@@ -71,7 +71,19 @@ Your 5-10 question survey:
 Identify and describe survey features:
 
 ```
-write your answer here
+1. Sample type: Stratified cross-sectional design. Rejective sampling was part of the survey design.
+2. Sample size: A field sample of 50,000 was used. An expectation of 24,000 surveys would be complete. The response rate was 41.9%. The actual number excluding rejected responses was 16,149.                           
+3. Target population: The target population for the GSS Giving, volunteering and participating includes all persons 15 years of age and older living in the ten provinces of Canada. It excludes full-time (residing for more than six months) residents of institutions. 
+4. Sampling frame: The sampling frame combines the use of landline and cellular telephone from the Census and various administrative sources with Stats Canada's dwelling frame. 
+5. Survey mode(s): The survey modes include an electronic questionaire or through computer assisted telephone interview. No proxy reporting was allowed and the survey could be answered in English or French.
+6. Timeline: Pilot: February 19, 2018 to March 30, 2018, Main survey: September 04, 2018 to December 28, 2018
+7. Response rate: The response rate was 41.9%. The actual number excluding rejected responses was 16,149.
+8. Weights: The probability of weights in initally calculated as number of records sampling in the stratum divided by the total number of records in the stratum from the survey frame. Due to how grouping of phone numbers to a single household could be erroneous due to possible resampling of the same home using two different phone numbers or missing a household due to the incorrect inclusion of a separate phone number, questions were made to address this situation. Phone numbers associated with businesses, institutions or other groupings that are out of scope and not in service numbers were removed. Non-response were grouped into 3 categories: some information available, various sources to back up information or no information. These each had appropriate methods to account for. An individual person weight was calculated by multiplying the household weight by the number of people 15 or older in the household. To account for rejective sampling, the calculations are adjusted to (sum of weights for non-volunteer respondents in each stratum - age group) divided by (sum of weights for non-volunteer respondents not 'rejected' in each stratum - age group). Other weighting adjustments were completed to account for stratums, income and province, age and sex. 
+9. Data processing: Responses were entered directly into computers by respondents who self-completed the electronic questionnaire and by interviewers who completed interviews with telephone respondents. The program used had a range of codes for each question, built in edits and automatically followed the flow of the questionnaire.
+10. Cleaning, imputation, etc: Validation measures used include analysis of changes over time, verification of estimates through cross-tabulations, and confrontation with other similar data sources. Imputation was made in most cases by using donor records selected through a score function. Characteristics of each record with item or partial nonresponse were compared to characteristics on all donor records. When the characteristic was the same on the donor record and recipient record, the donor's score increased. The highest score was used to fill in missing information of the nonrespondent. 
+11. Sources of error: Sampling error: The bootstrap method was used to estimate sampling variability. Response rate was 41.9%, which could be a source of error. Non-sampling error: Imperfect coverage errors include households without phone service which can inflict bias. Non-response leads to error as the groups who do not respond could impact the data. Reponse errors and processing errors may also exist.
+12. Limitations, known biases, etc: Any group without phone service is not included in the survey and the weight is adjusted to account for it. Nonresponse bias also involved the adjustment of weights. Some limitations include the exclusion of the population of the territories, and full time residents of institutions.
+13. Link to documentation and any additional sources used: https://www23.statcan.gc.ca/imdb/p2SV.pl?Function=getSurvey&Id=796234, https://www150.statcan.gc.ca/n1/pub/45-25-0001/index-eng.htm download the microdata for 2018 and use the Guide.
 ```
 
 ## Rubric
